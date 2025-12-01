@@ -1,0 +1,45 @@
+.container{
+    width: 400px;
+    height: 400px;
+    border: 3px solid rgb(20, 172, 144);
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-content: space-around;
+    margin: 30px auto;
+
+}
+
+.container div{
+    width: 100px;
+    height: 100px;
+    border: 3px solid black;
+    border-radius: 10px;
+    text-align: center;
+    font-size:50px ;
+    background-color: rgb(115, 120, 122);
+}
+
+.nav{
+    height: 50px;
+    width: 900px;
+    border: 2px solid rgb(20, 172, 144);
+    display: flex;
+    align-content: space-evenly;
+    border-radius: 10px;
+    background-color: rgb(221, 153, 176);
+}
+
+.nav li{
+    height: 50px;
+    width: 80px;
+    list-style: none;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+

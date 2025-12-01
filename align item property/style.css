@@ -1,0 +1,35 @@
+#container{
+    height: 300px;
+    width: 50%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    /* flex-wrap: wrap; */
+
+}
+
+
+#first{
+    /* align-self:flex-end ; */
+    /* flex-basis: 250px; */
+    flex-grow: 1;
+    /* flex-shrink: 2; */
+}
+/* #second{
+    flex-grow: 2;
+} */
+
+h1{
+    text-align: center;
+}
+
+#container div{
+    height: 110px;
+    width: 80px;
+    color: white;
+    text-align: center;
+    font-size: 0.5em;
+}
+

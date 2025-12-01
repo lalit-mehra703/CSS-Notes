@@ -1,0 +1,42 @@
+.box{
+    height: 100px;
+    width: 300px;
+    background-color: pink;
+    animation-name: fontAnimation,colourAnimation,widthAnimation;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0;
+    animation-iteration-count: 3;
+    animation-direction: normal;
+}
+
+@keyframes fontAnimation{
+    from{
+        font-size: 20px;
+        color: pink;
+    }
+    to{ 
+        font-size: 40px;
+        color: aquamarine;
+        border-radius: 15px;
+    }
+}
+
+@keyframes colourAnimation {
+    from{
+        background-color: green;
+    }
+
+    to{
+        background-color: blue;
+    }
+}
+
+@keyframes widthAnimation {
+    from{
+        width: 10px;
+    }
+    to{
+        width: 400px;
+    }
+}

@@ -1,0 +1,13 @@
+#outer{
+    height: 100px;
+    width: 300px;
+    background-color: rebeccapurple;
+    margin: 50px ;
+}
+
+#inner{
+    height: 50%;
+    width: 50%;
+    background-color: aqua;
+    margin: 10%;
+}

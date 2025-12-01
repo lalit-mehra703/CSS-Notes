@@ -1,0 +1,40 @@
+*{
+    margin: 10px;
+}
+.duration{
+    height: 100px;
+    width: 100px;
+    background-color: #853ec9;
+    transition-duration: 3s;
+    display: inline-block;
+    text-align: center;
+    align-content: center;
+}
+
+.duration:hover{
+    background-color: palevioletred;
+    border-radius: 50%;
+}
+
+.delay{
+    height: 100px;
+    width: 100px;
+    background-color: #853ec9;
+    transition-duration: 3s;
+    transition-delay: 3s;
+    display: inline-block;
+    text-align: center;
+    align-content: center;
+}
+
+.delay:hover{
+    background-color: palevioletred;
+    border-radius: 50%;
+}
+
+.timingFunc{
+    width: 100px;
+    height: 100px;
+    background-color: #853ec9;
+    margin: auto 0;
+}
